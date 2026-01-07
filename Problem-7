@@ -1,0 +1,14 @@
+function findEven(arr) {
+    let even = [];
+
+    for (let num of arr) {
+        if (num % 2 === 0) {
+            even.push(num);
+        }
+    }
+    return even;
+}
+console.log(findEven([1, 2, 3, 4, 5, 6]))
+
+
+
